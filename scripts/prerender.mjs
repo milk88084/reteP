@@ -58,6 +58,9 @@ function injectHead(tpl, head) {
 const vite = await createServer({
   appType: 'custom',
   server: { middlewareMode: true },
+  // Only ssrLoadModule is used here, so skip the browser dependency scan: Vite 6
+  // logs an error when the server closes before that scan finishes.
+  optimizeDeps: { noDiscovery: true, include: [] },
   logLevel: 'warn',
 })
 

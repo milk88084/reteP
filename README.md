@@ -44,7 +44,7 @@ iOS App 與本網頁版 **共用同一組後端 API 與 Clerk 專案**。
 
 | Layer     | Technology                                                    |
 | --------- | ------------------------------------------------------------- |
-| Build     | Vite 5 + React 18 + TypeScript 5                              |
+| Build     | Vite 6 + React 18 + TypeScript 5                              |
 | 路由      | react-router-dom 6（`createBrowserRouter`）                   |
 | 樣式      | Tailwind CSS 3 + Framer Motion 11                            |
 | 狀態      | Zustand 4（`foodLogStore` / `settingsStore` / `uiStore`）     |
